@@ -1,0 +1,19 @@
+# docker-compose.override.yml
+# This file can be used to override settings locally without modifying the main docker-compose.yml
+# Uncomment and modify as needed for your local environment
+
+# Example: Mount your local source code into Jenkins
+# version: '3.8'
+# 
+# services:
+#   jenkins:
+#     volumes:
+#       - ./workspace:/var/jenkins_home/workspace
+#       - ./plugins:/var/jenkins_home/plugins
+#
+#   sonarqube:
+#     # Override with more memory for better performance
+#     environment:
+#       - SONARQUBE_JDBC_URL=jdbc:postgresql://postgres:5432/sonarqube
+#       - SONARQUBE_JDBC_USERNAME=sonarqube
+#       - SONARQUBE_JDBC_PASSWORD=sonarqube
